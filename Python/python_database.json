@@ -1,0 +1,39 @@
+{
+    "users": [
+        {
+            "id": "600a6f3c-2f59-4a41-b1ae-f15b4206f329",
+            "username": "joe",
+            "email": "",
+            "age": "",
+            "password": "$argon2id$v=19$m=65536,t=3,p=4$ho5s0bIon6jJty+Ofh9yaw$YRRpR+PR18Jpt+Nx0//J3dIYp7wysmaH9/MvIEO4ez8",
+            "packs": 0,
+            "is_rewards_member": false,
+            "gold_card_points": 0,
+            "owned_cards": [],
+            "team": {
+                "1": [],
+                "2": [],
+                "3": []
+            }
+        },
+        {
+            "id": "bce3ff57-a51c-49e2-b4b0-ffc0bc8dda43",
+            "username": "rosa",
+            "email": "",
+            "age": "",
+            "password": "$argon2id$v=19$m=65536,t=3,p=4$1Jc0yBKKiT0NvVmEKzw4Ng$w0/t/9LFrdsnSmHBqBHL0F8T3+P5H781Ee0+llXu5Ys",
+            "packs": 0,
+            "is_rewards_member": false,
+            "gold_card_points": 0,
+            "owned_cards": [],
+            "team": {
+                "1": [],
+                "2": [],
+                "3": []
+            }
+        }
+    ],
+    "cards": [],
+    "games": [],
+    "teams": []
+}
